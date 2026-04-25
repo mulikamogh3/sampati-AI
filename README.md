@@ -4,7 +4,7 @@
 
 IT converts a user's uploaded Form 16 PDF into a personalised financial strategy in under 10 seconds. Built for the **ET GenAI Hackathon 2026 — Track 9**.
 
-**Live Prototype:** https://etgen-85qg.vercel.app/
+**Live Prototype:** https://sampatirit.vercel.app/
 
 ---
 
