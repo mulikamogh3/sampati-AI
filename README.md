@@ -1,8 +1,8 @@
-# ET Sentinel — AI Money Mentor
+# Sampati AI 
 
 > **Transforming Tax Leakage into Generational Wealth**
 
-ET Sentinel converts a user's uploaded Form 16 PDF into a personalised financial strategy in under 10 seconds. Built for the **ET GenAI Hackathon 2026 — Track 9**.
+IT converts a user's uploaded Form 16 PDF into a personalised financial strategy in under 10 seconds. Built for the **ET GenAI Hackathon 2026 — Track 9**.
 
 **Live Prototype:** https://etgen-85qg.vercel.app/
 
@@ -16,7 +16,7 @@ India has over 80 million salaried taxpayers. The average employee leaves **Rs.4
 
 ## System Architecture
 
-ET Sentinel operates on a **Supervisor-Specialist** model: four agents coordinate to ensure zero hallucinated math and traceable advice.
+IT operates on a **Supervisor-Specialist** model: four agents coordinate to ensure zero hallucinated math and traceable advice.
 
 ```
 Form 16 PDF
@@ -287,7 +287,7 @@ et-sentinel/
 
 ## Limitations & Disclaimers
 
-- ET Sentinel analyses the **Old Tax Regime** only. New Regime comparison (AY 2024-25 default) is on the roadmap.
+-IT analyses the **Old Tax Regime** only. New Regime comparison (AY 2024-25 default) is on the roadmap.
 - Results are based solely on data present in the uploaded Form 16. Income from other sources (house property, capital gains, business income) is not considered.
 - Net worth and monthly savings figures are **estimates** based on standard heuristics, not actual financial statements.
 - All AI outputs are for educational purposes only and are not a substitute for advice from a SEBI-registered financial advisor or Chartered Accountant.
@@ -296,8 +296,8 @@ et-sentinel/
 
 ## Team
 
-Developed by **Amogh, Tansiqa, Atharv, Shravan** for the ET GenAI Hackathon 2026.
+Developed by **Amogh, Tansiqa, Atharv, vishwasamradyni** for the ET GenAI Hackathon 2026.
 
 ---
 
-*ET Sentinel — because every rupee of tax leakage is a rupee that doesn't compound.*
+*SampatiAI  — because every rupee of tax leakage is a rupee that doesn't compound.*
